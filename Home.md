@@ -3,4 +3,4 @@
 - [iOS 그라운드 룰](https://github.com/guswns1659/TeamRocket/wiki/iOS-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [API 문서 : swagger](http://15.164.255.212/api/swagger-ui.html#/)
 - [목업 디자인](https://github.com/guswns1659/TeamRocket/wiki/Design-Guide-Document)
-- [API 문서 초안 : hackmd](https://hackmd.io/rVPo2a8qTkCtdVtTKILRPQ?edit#)
+- [API 문서 초안 : hackmd](https://hackmd.io/2_-5SslcQVCFxXFKtuWPPg)
